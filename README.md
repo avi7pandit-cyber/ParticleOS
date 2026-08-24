@@ -1,6 +1,6 @@
-# ParticleOS
+# AvLiDi (avirat linux distribution)
 Trying to make a nice Linux distro thingy. subscire to my YT TheHumbledPerson
-# Particle OS ⚛️
+# AvLiDi⚛️
 
 **A lightweight gaming and creator-focused Linux distribution.**
 
